@@ -38,3 +38,4 @@
 |---|---|
 | 01. Вывод и сборка программы | [Теория](001-output/theory.md) · [Практика](001-output/practice.cpp) |
 | 02. Переменные и типы | [Теория](002-variables/theory.md) · [Практика](002-variables/practice.cpp) |
+| 03. Ввод данных и арифметика | [Теория](003-input/theory.md) · [Практика](003-input/practice.cpp) |
